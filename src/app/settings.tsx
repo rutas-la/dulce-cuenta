@@ -11,7 +11,7 @@ import { restore } from '../services/billing';
 import { pickTextFile, shareText } from '../services/files';
 import { useApp } from '../state/AppContext';
 
-export const PRIVACY_URL = 'https://rutas-la.github.io/dulce-cuenta/privacidad.html';
+export const PRIVACY_URL = 'https://rutas-la.github.io/politicas/dulce-cuenta/privacidad.html';
 
 function pctOf(t: string, max: number): number | null {
   const v = Number(t.trim().replace(',', '.').replace('%', ''));

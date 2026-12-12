@@ -29,7 +29,7 @@ Para probar en tu teléfono antes: `npx eas-cli@latest build -p android --profil
 ## 4. Crear la app en Play Console
 1. Crear app → nombre "Dulce Cuenta: Costos y Pedidos", idioma español (Latinoamérica), App, Gratis.
 2. Completar con `store/ficha-play-store.md`: descripción, capturas (`store/capturas/`), icono 512 (`store/icon-512.png`), gráfico (`store/feature-graphic.png`), política de privacidad, seguridad de datos, clasificación de contenido, público objetivo, anuncios: no.
-3. Política de privacidad: publicar `docs/privacidad.html` (GitHub Pages del repo) (ya tiene el correo de contacto apps.ba.digital@gmail.com y el responsable BA Digital).
+3. Política de privacidad: ya publicada en https://rutas-la.github.io/politicas/dulce-cuenta/privacidad.html (ya tiene el correo de contacto apps.ba.digital@gmail.com y el responsable BA Digital).
 
 ## 5. Suscripciones
 1. Subir primero el AAB a **Prueba interna** (las suscripciones necesitan una versión subida con la librería de facturación).
@@ -38,7 +38,7 @@ Para probar en tu teléfono antes: `npx eas-cli@latest build -p android --profil
 
 ## 6. Antes de enviar: completar datos legales
 - `docs/privacidad.html` y `store/ficha-play-store.md`: correo de contacto (apps.ba.digital@gmail.com) y responsable (BA Digital) ya completados.
-- Publicar `docs/privacidad.html` en una URL pública: GitHub Pages (Settings → Pages → rama `main`, carpeta `/docs`; en repos privados requiere GitHub Pro) u otro alojamiento. Si la URL cambia, actualizar `PRIVACY_URL` en `src/app/settings.tsx`.
+- Política de privacidad: ya publicada en https://rutas-la.github.io/politicas/dulce-cuenta/privacidad.html (repo público `rutas-la/politicas`, GitHub Pages). Si cambias el texto de `docs/privacidad.html`, copia el archivo también a `politicas/dulce-cuenta/privacidad.html` e `index.html`.
 
 ## 7. Pruebas y lanzamiento
 0. Probar en el teléfono antes: crear 2 o 3 recetas reales, un pedido con seña, enviar el presupuesto por WhatsApp, hacer un respaldo y restaurarlo.

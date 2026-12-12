@@ -7,7 +7,7 @@
 - **Etiquetas:** pequeños negocios, productividad, comida
 - **Correo de contacto:** apps.ba.digital@gmail.com
 - **Desarrollador / responsable:** BA Digital
-- **Política de privacidad:** https://rutas-la.github.io/dulce-cuenta/privacidad.html (archivo `docs/privacidad.html`; ver PUBLICAR.md)
+- **Política de privacidad:** https://rutas-la.github.io/politicas/dulce-cuenta/privacidad.html
 - **Público objetivo:** 18+
 - **Anuncios:** No contiene anuncios
 
